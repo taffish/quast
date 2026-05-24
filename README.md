@@ -14,9 +14,9 @@ Package metadata:
 ```text
 name: quast
 command: taf-quast
-version: 5.3.0-r1
+version: 5.3.0-r2
 kind: tool
-image: ghcr.io/taffish/quast:5.3.0-r1
+image: ghcr.io/taffish/quast:5.3.0-r2
 upstream release: quast_5.3.0
 upstream runtime version: QUAST v5.3.0, c3eb988a
 native platform: linux/amd64
@@ -34,7 +34,7 @@ taf install quast
 Install the exact release:
 
 ```sh
-taf install quast 5.3.0-r1
+taf install quast 5.3.0-r2
 ```
 
 For local testing before the app is published to the public index:
@@ -153,9 +153,8 @@ through amd64 emulation; this is not native linux/arm64 support.
 QUAST itself is distributed under GPLv2. The release package also bundles
 third-party tools and data with separate license terms, including GeneMark,
 SILVA-related terms for MetaQUAST reference discovery, Krona, minimap2, BWA,
-BEDTools, GlimmerHMM, Barrnap, and others. The upstream `LICENSE.txt` is included
-as this app's `LICENSE` file and is also present in the image at
-`/opt/quast/LICENSE.txt`. Review it before restricted, non-academic, or
+BEDTools, GlimmerHMM, Barrnap, and others. The TAFFISH app repository `LICENSE` is Apache-2.0. The upstream
+`LICENSE.txt` remains present in the image at `/opt/quast/LICENSE.txt`. Review it before restricted, non-academic, or
 commercial use.
 
 ## Smoke Coverage
@@ -171,6 +170,10 @@ Smoke tests are self-contained and run without network access. They check:
 
 The smoke tests verify container integrity and representative basic behavior;
 they do not replace full scientific validation on real assemblies.
+
+## License Boundary
+
+The TAFFISH app packaging files are licensed under Apache-2.0. The packaged upstream QUAST software is covered by: GPL-2.0-only with bundled third-party components. Bundled third-party components, datasets, models, and external resources keep their own license terms.
 
 ## Upstream
 

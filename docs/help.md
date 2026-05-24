@@ -1,4 +1,4 @@
-taf-quast 5.3.0-r1
+taf-quast 5.3.0-r2
 
 QUAST evaluates genome and metagenome assemblies with reference-aware metrics,
 no-reference summaries, MetaQUAST, QUAST-LG, and Icarus reports.
@@ -65,6 +65,12 @@ Platform:
   --platform linux/amd64, so arm64 hosts use amd64 emulation when supported.
   Native linux/arm64 is not claimed because the QUAST release includes x86-64
   linux_64 binary components.
+
+License:
+  TAFFISH app packaging: Apache-2.0.
+  Upstream software: GPL-2.0-only with bundled third-party components.
+  Bundled components, data, models, and external resources keep their
+  own license terms.
 
 Boundaries:
   This app installs the standard QUAST release package, not setup.py
