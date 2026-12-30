@@ -8,6 +8,15 @@ QUAST reports quality metrics for genome and metagenome assemblies with or witho
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+QUAST 5.3.0 includes these four Linux amd64 entry points. Name the script after the launcher.
+
+- **Assembly assessment** — `quast.py` is the default. `metaquast.py` covers metagenome assemblies and `quast-lg.py` covers large genomes.
+- **Reports** — `icarus.py` generates interactive HTML visualizations with bundled viewer assets.
+
+Full MetaQUAST reference discovery databases, BLAST downloads, Augustus/BUSCO data and GRIDSS downloads are separate. Optional features may fetch resources over the network.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
