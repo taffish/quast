@@ -8,7 +8,7 @@ QUAST is developed by the [QUAST project](https://github.com/ablab/quast). [TAFF
 
 **TAFFISH Tool** · `quast` · `5.3.0-r2`
 
-📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/quast/5.3.0-r2/).\
+📖 **Usage guide** — See how to install and use this version on [TAFFISH Hub](https://taffish.github.io/en/apps/quast/5.3.0-r2/).\
 📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/quast) and [GHCR](https://github.com/taffish/quast/pkgs/container/quast).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
