@@ -2,9 +2,14 @@
 
 QUAST reports quality metrics for genome and metagenome assemblies with or without a reference genome.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+QUAST is developed by the [QUAST project](https://github.com/ablab/quast). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `quast` · `5.3.0-r2` · [Upstream](https://github.com/ablab/quast) · [TAFFISH Hub](https://taffish.github.io/en/apps/quast/5.3.0-r2/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `quast` · `5.3.0-r2`
+
+📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/quast/5.3.0-r2/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/quast) and [GHCR](https://github.com/taffish/quast/pkgs/container/quast).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
